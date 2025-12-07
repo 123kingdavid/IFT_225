@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me - Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="contact-header">
+        <nav class="contact-nav-links">
+            <a href="#">About me</a>
+            <a href="#">Works</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="studio-logo">STUDIO</div>
+        <div class="contact-actions">
+            <span class="cart-icon">🛒</span>
+            <a href="login.html" class="btn-log-in">Log in</a>
+            <a href="#" class="btn-get-started">Get started</a>
+        </div>
+    </header>
+
+    <main class="contact-main">
+        <h1 class="contact-title">Contact me</h1>
+
+        <div class="contact-grid">
+            <section class="info-section">
+                <p>Manhattan, New York</p>
+                <p>2023</p>
+                <strong>Office hours</strong>
+                <p>Monday - Friday</p>
+                <p>11 AM - 2 PM</p>
+            </section>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">Name (required)</label>
+                        <input type="text" id="firstName" placeholder="First Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="lastName" placeholder="Last Name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service</label>
+                    <select id="service">
+                        <option value="">Select a service...</option>
+                        <option value="web-design">Web Design</option>
+                        <option value="branding">Branding</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email (required)</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="radio-group">
+                    <input type="radio" id="signup" name="updates">
+                    <label for="signup">Sign up for news and updates</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="projectDescription">Project description</label>
+                    <input type="text" id="projectDescription">
+                </div>
+
+                <button type="submit" class="btn-submit">Submit</button>
+            </form>
+        </div>
+
+    </main>
+
+    <footer class="contact-footer">
+        <div class="footer-contact-info">
+            <p class="email">contact@studio.com</p>
+            <p class="phone">(+48) 762 864 075</p>
+        </div>
+        <div class="footer-details">
+            <div class="footer-links">
+                <p>Say hello <a href="#">Work with us</a></p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+            <div class="copyright-info">
+                © 2023 Template by Produlle Studio | Photos from pexels.com
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
